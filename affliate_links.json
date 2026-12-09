@@ -1,7 +1,7 @@
 [
   {
     "id": "amazon_curated_store",
-    "enabled": false,
+    "enabled": true,
     "titleHindi": "पूजा सामग्री एवं आध्यात्मिक संग्रह",
     "titleEnglish": "Puja Samagri & Spiritual Essentials",
     "affiliateUrl": "https://www.amazon.in/s?k=devotional+gifts&crid=34KHEREQC615I&sprefix=devetional%2Caps%2C304&linkCode=ll2&tag=quantacores02-21&linkId=25873b0c56ad26a7dba16dd9791d4c45&ref_=as_li_ss_tl"
