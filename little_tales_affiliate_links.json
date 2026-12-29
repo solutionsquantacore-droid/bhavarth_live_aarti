@@ -1,7 +1,7 @@
 [
   {
     "id": "amazon_curated_store",
-    "enabled": false,
+    "enabled": true,
     "affiliateUrl": "https://www.amazon.in/s?k=story+books+for+kids+9-12+years&crid=H1NLLSIVGIB0&sprefix=story+books%2Caps%2C306&linkCode=ll2&tag=quantacores02-21&linkId=e585dac499605d28fa55584ec1d44236&ref_=as_li_ss_tl"
   }
 ]
